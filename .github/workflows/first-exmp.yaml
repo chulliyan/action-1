@@ -10,7 +10,9 @@ jobs:
         - name: checkout repository
           uses: actions/checkout@v6
         - name: Install cowsay
-          run: sudo apt install -y cosway
+          run: |
+            sudo apt update
+            sudo apt install -y cowsay
         - name: cosway draw dragon
           run: cowsay -f dragon "I want a devops job urgently" > dragon.txt
         - name: display the duagram
