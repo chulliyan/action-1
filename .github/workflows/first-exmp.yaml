@@ -9,6 +9,12 @@ jobs:
         steps:
         - name: checkout repository
           uses: actions/checkout@v6
+        - name: Install cowsay
+          run: sudo apt install -y cosway
+        - name: cosway draw dragon
+          run: cowsay -f dragon "I want a devops job urgently" > dragon.txt
+        - name: display the duagram
+          run: cat dragon.txt
         - name: welcome message
           run: echo "My first github action job"
         - name: list files
